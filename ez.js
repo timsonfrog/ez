@@ -2,14 +2,14 @@
 // @name         [N]yx Chess.com Best Move Dots + Autoplay + Elo Soften
 // @namespace    https://nyx.local/
 // @version      1.9.5
-// @description  Local Stockfish ASM.js dots + autoplay. Real low-Elo play: Skill+UCI_Elo always applied, aggressive soft picks, lower depth at low targets. ASM Stockfish 19.
-// @author       [N]yx
+// @description  
+// @author       ME
 // @match        https://www.chess.com/*
 // @match        https://chess.com/*
 // @grant        GM_xmlhttpRequest
 // @connect      unpkg.com
-// @connect      cdn.jsdelivr.net
-// @run-at       document-idle
+// @connect      cdn.jsdeliv
+// @run-at       doc
 // ==/UserScript==
 
 (function () {
